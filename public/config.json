@@ -1,1 +1,89 @@
-{"gameTitle":"Christmas Village","language":"en","theme":{"background":"#102d25","accent":"#e4b85e","text":"#fff8e9"}}
+{
+  "gameTitle": "Christmas Village",
+  "language": "en",
+  "theme": {
+    "background": "#102d25",
+    "accent": "#e4b85e",
+    "text": "#fff8e9"
+  },
+  "background": {
+    "wide": "assets/bg/bg-wide.webp",
+    "tall": "assets/bg/bg-tall.webp",
+    "wideFallback": "assets/bg/bg-wide.png",
+    "tallFallback": "assets/bg/bg-tall.png",
+    "size": "cover",
+    "position": "center top",
+    "attachment": "fixed"
+  },
+  "shelfAsset": "assets/shelf.png",
+  "trees": [
+    "assets/trees/cluster1-trim.webp",
+    "assets/trees/cluster2-trim.webp",
+    "assets/trees/cluster3-trim.webp"
+  ],
+  "glow": {
+    "freeBrightness": 0.65,
+    "freeSaturate": 0.75,
+    "occupiedShadow": "0 0 18px rgba(255,170,70,0.55)",
+    "transitionSeconds": 0.8,
+    "flickerMin": 3,
+    "flickerMax": 5
+  },
+  "layout": {
+    "desktopColumns": 6,
+    "mobileColumns": 3,
+    "mobileBreakpoint": 620
+  },
+  "notes": "shelfGroundRatio is measured from the median first opaque alpha row to the last opaque row in shelf.png. If alpha scanning fails, main.js uses groundOffsetPx fallback of 50 source-image pixels.",
+  "doorPositions": {
+    "house-01": {
+      "doorX": 50,
+      "doorY": 76
+    },
+    "house-02": {
+      "doorX": 50,
+      "doorY": 76
+    },
+    "house-03": {
+      "doorX": 50,
+      "doorY": 76
+    },
+    "house-04": {
+      "doorX": 50,
+      "doorY": 76
+    },
+    "house-05": {
+      "doorX": 50,
+      "doorY": 76
+    },
+    "house-06": {
+      "doorX": 50,
+      "doorY": 76
+    },
+    "house-07": {
+      "doorX": 50,
+      "doorY": 76
+    },
+    "house-08": {
+      "doorX": 50,
+      "doorY": 76
+    },
+    "house-09": {
+      "doorX": 50,
+      "doorY": 76
+    },
+    "house-10": {
+      "doorX": 50,
+      "doorY": 76
+    },
+    "house-11": {
+      "doorX": 50,
+      "doorY": 76
+    },
+    "house-12": {
+      "doorX": 50,
+      "doorY": 76
+    }
+  },
+  "shelfGroundRatio": 0.22
+}
